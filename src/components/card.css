@@ -1,0 +1,27 @@
+.card {
+  width: 120px;
+  height: 130px;
+  background: #fff;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card__img {
+  font-size: 40px;
+}
+
+.card__title {
+  font-size: 14px;
+  color: #333;
+}

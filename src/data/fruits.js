@@ -1,0 +1,17 @@
+export const fruits = [
+  { name: "Watermelon", emoji: "🍉" },
+  { name: "Orange", emoji: "🍊" },
+  { name: "Cherry", emoji: "🍒" },
+  { name: "Lemon", emoji: "🍋" },
+  { name: "Blueberry", emoji: "🫐" },
+  { name: "Banana", emoji: "🍌" },
+  { name: "Peach", emoji: "🍑" },
+  { name: "Coconut", emoji: "🥥" },
+  { name: "Papaya", emoji: "🥭" },
+  { name: "Dragon Fruit", emoji: "🐉" },
+  { name: "Grape", emoji: "🍇" },
+  { name: "Mango", emoji: "🥭" },
+  { name: "Mangosteen", emoji: "🟣" },
+  { name: "Durian", emoji: "🌰" },
+  { name: "Avocado", emoji: "🥑" },
+];

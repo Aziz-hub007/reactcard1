@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f7c6d0;
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+.title {
+  font-size: 40px;
+  margin-bottom: 30px;
+  color: #000;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
